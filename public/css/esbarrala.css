@@ -1,0 +1,103 @@
+.body:not(.cuerpobarra) {
+  background-image: url("../images/fondocuadros.jpg");
+  background-position: center;
+  background-size: cover;
+  background-color: white;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  border: 0;
+  height: 100vh;
+}
+.logo {
+  width: 45px;
+  height: 45px;
+}
+.logor {
+  fill: #626161;
+  width: 20px;
+  overflow: hidden;
+  justify-self: center;
+}
+.cuerpobarra {
+  background-color: black;
+  background-size: cover;
+  width: max-content;
+  position: fixed;
+  border-radius: 10px;
+  padding: 2rem 1rem;
+  transform: translateY(5%);
+  border-color: #fe9307;
+  border-style: solid;
+  font-family: "Courier New", Courier, monospace;
+  font-weight: bold;
+}
+.cuerpobarra:hover .elementosbarra {
+  grid-template-columns: 40px 1fr;
+}
+.cuerpobarra:hover .elementosbarra {
+  grid-template-columns: 40px 1fr;
+}
+.listabarra {
+  list-style: none;
+  padding: 0;
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.elementosbarra:not(.logobarra, .usuario) {
+  padding: 0.8rem 1.3rem;
+  border-radius: 3px;
+
+  display: grid;
+  align-items: center;
+  grid-template-columns: 40px 0fr;
+
+  background-color: rgb(87, 87, 87);
+  color: #fe9307;
+  transition: grid-template-columns 1s;
+}
+.elementosbarra:not(.logobarra, .usuario):hover {
+  background-color: #c1c1c1;
+  color: white;
+  cursor: pointer;
+}
+.logobarra, .usuario{
+  padding: 0.1rem 1.3rem;
+  border-radius: 3px;
+
+  display: grid;
+  align-items: center;
+  grid-template-columns: 40px 0fr;
+  color: whitesmoke;
+  transition: grid-template-columns 1s;
+  margin-bottom: 1rem;
+}
+.logo {
+  width: 100%;
+  overflow: hidden;
+  justify-self: center;
+  color: aliceblue;
+}
+.barraocultar, .usuario {
+  overflow: hidden;
+}
+
+.textoculto {
+  text-decoration: none;
+  overflow: hidden;
+  color: #fe9307;
+}
+.text{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 10px;
+}
+.usuario{
+  margin-top: 70px;
+  color: white;
+  font-size: 25px;
+  background-color: black;
+}
+

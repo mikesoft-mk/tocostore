@@ -1,0 +1,68 @@
+/* Contenedor general en columna */
+#ventageneral {
+  display: flex;
+  flex-direction: column;   /* 👈 todo en una columna */
+  align-items: center;      /* centrado horizontal */
+  width: 65%;               /* ocupa el 80% del ancho */
+  margin: 20px auto;        /* centrado automático */
+  gap: 20px;                /* separación entre bloques */
+}
+
+/* Cada bloque (formularios, tablas) */
+#ventanavent1, #ventanavent2, .tablaventa1, .tablaventa2 {
+  width: 100%;              /* que ocupen todo el ancho disponible */
+  padding: 15px;
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Formularios: inputs en fila */
+.formulariogeneral {
+  display: flex;
+  flex-wrap: wrap;          /* permite que los inputs se ajusten */
+  gap: 12px;                /* separación entre inputs */
+  align-items: flex-start;
+}
+
+/* Inputs ocupan espacio proporcional */
+.formulariogeneral .inputgeneral {
+  flex: 1;                  /* todos los inputs se reparten el espacio */
+  min-width: 150px;         /* ancho mínimo para no colapsar */
+}
+
+/* Botones debajo de los inputs */
+.formulariogeneral .boton {
+  flex: 0 0 100%;           /* 👈 ocupa toda la fila, debajo de inputs */
+  margin-top: 10px;
+}
+
+.btnnuevo {
+  display: block;              /* 👈 ocupa toda la línea */
+  width: 100%;                 /* 👈 ancho completo del contenedor */
+  padding: 14px 20px;
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #22c55e, #16a34a); /* verde degradado */
+  color: #fff;
+  cursor: pointer;
+  transition: transform .15s ease, box-shadow .3s ease, background .3s ease;
+  box-shadow: 0 6px 16px rgba(34, 197, 94, 0.4);
+}
+
+.btnnuevo:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(34, 197, 94, 0.5);
+  background: linear-gradient(135deg, #16a34a, #15803d);
+}
+
+.btnnuevo:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(34, 197, 94, 0.4);
+}

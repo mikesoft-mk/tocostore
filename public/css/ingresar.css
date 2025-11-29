@@ -1,0 +1,96 @@
+.formulariocliente{
+    width: 600px;
+    height: max-content;
+    background-color: rgb(52, 51, 48);
+    opacity: 80%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 10px;
+    margin: auto;
+    border: 2px solid white;
+    justify-items: center ;
+    border-radius: 10px;
+}
+.cliente{
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+.titulo{
+    font-family:'Courier New', Courier, monospace;
+    color: #fe9307;
+    font-weight: bold;
+}
+.botonin{
+    background-color: black;
+    padding: 5px;
+    color:#fe9307;
+    font-size: 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    width: 49.5%;
+
+}
+
+.botonca{
+    background-color: white;
+    padding: 5px;
+    color:#fe9307;
+    font-size: 20px;
+    border-radius: 10px;
+    font-weight: bold;
+    width: 49.5%;
+}
+
+.boton:hover{
+    background-color: rgb(199, 126, 0);
+    color:white;
+    cursor: pointer;
+}
+
+.login{
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+    font-family:'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+.titulologin{
+    color: #ff0000;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    border: black solid 2px;
+    border-radius: 5px;
+
+}
+
+.botonlin, .botonlca{
+    background-color: black;
+    color: #ff0000;
+    padding: 15px;
+    border-radius: 15px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 20px;
+    width: 49.5%;
+}
+.botonl:hover{
+    background-color: #ff0000;
+    color: black;
+    cursor:pointer;
+}
+
+.btnnuevo{
+    background-color: rgb(199, 126, 0);
+    color: red;
+    font-size: 15PX;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    border-radius:  10px;
+}
